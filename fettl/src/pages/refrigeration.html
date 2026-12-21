@@ -1,0 +1,201 @@
+<!--
+title: Chiller and refrigeration monitoring for food and drink sites | Fettl
+description: Fettl measures every chiller and compressor on your site, finds the waste and prompts your team and contractor to fix it. 30% less energy on the refrigeration we changed. Nothing up front, half the verified saving after.
+nav: sectors
+-->
+<style>
+.rf-hero-num{font-size:clamp(88px,11vw,150px)}
+.rf-calc{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);border-radius:var(--r-lg);padding:32px}
+.rf-calc label{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:15px;color:var(--on-dark2)}
+.rf-calc .copv{font-family:Archivo,sans-serif;font-stretch:72%;font-weight:800;font-size:56px;line-height:.9;color:var(--on-dark)}
+.rf-scale{display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--on-dark2)}
+.rf-out{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:rgba(255,255,255,.12);border-radius:var(--r);overflow:hidden;margin-top:28px}
+.rf-out>div{background:var(--pine);padding:20px}
+.rf-out .mono{font-size:11px;letter-spacing:.06em;color:var(--on-dark2)}
+.rf-out .readout{margin-top:8px;color:var(--mint)}
+.rf-out .readout small{font-size:.45em;color:var(--on-dark2);margin-left:4px}
+.rf-flow{margin-top:28px}
+.rf-flow .lbl{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--on-dark2)}
+.rf-flow .trk{height:14px;border-radius:999px;background:rgba(255,255,255,.08);margin-top:6px;overflow:hidden}
+.rf-flow .trk i{display:block;height:100%;border-radius:999px;transition:width .3s}
+.rf-flow .cool i{background:#7FB8E8;width:100%}
+.rf-flow .elec i{background:var(--orange)}
+.rf-flow>div+div{margin-top:16px}
+.rf-quote{border-left:4px solid var(--mint);padding-left:28px}
+.rf-links a.card>.tag{align-self:flex-start}
+@media (min-width:641px){.rf-facts{grid-template-columns:repeat(3,1fr)}}
+</style>
+
+<section class="hero grain dots">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="sectors.html">Sectors</a><span aria-hidden="true">/</span><span>Refrigeration</span></nav>
+<div class="hero-split">
+<div>
+<h1 class="disp h1">Chiller and refrigeration monitoring for <span class="hl">food and drink sites</span></h1>
+<p class="lead">Refrigeration is usually the biggest load on a food or drink site's electricity bill, and the one nobody watches until it breaks. We measure every chiller and compressor. The agent finds the waste and prompts your team and contractor. We take half the verified saving, after.</p>
+<div class="btns"><a class="btn btn-dark" href="contact.html">Check if your site qualifies</a><a class="btn btn-light" href="#cop">Try the COP calculator</a></div>
+</div>
+<div data-reveal>
+<div class="card green">
+<div class="num rf-hero-num">30%</div>
+<p>Less energy on the refrigeration we changed. <span class="ph">[N] refrigeration systems across [N] sites, [PERIOD]</span></p>
+</div>
+<dl class="facts mt16 rf-facts">
+<div><dt>Plant</dt><dd>Any make</dd></div>
+<div><dt>Fitting</dt><dd>Without stopping production</dd></div>
+<div><dt>Up front</dt><dd>Nothing</dd></div>
+</dl>
+</div>
+</div>
+</section>
+
+<section class="sec blueprint">
+<div class="cols">
+<div>
+<p class="eyebrow">How much goes on cooling</p>
+<h2 class="disp h2">How much of your electricity <span class="hl">goes on cooling</span></h2>
+<p class="lead">On many food and drink sites, refrigeration is the single biggest user of electricity. A small gain in how well it runs shows up across the whole bill.</p>
+</div>
+<div class="card" data-reveal>
+<p class="mono small green-t">SHARE OF SITE ELECTRICITY USED FOR REFRIGERATION</p>
+<div class="mt24">
+<div class="bar-row"><div class="lbl"><span>Frozen food</span><span class="mono">60%</span></div><div class="bar"><i data-w="60%"></i></div></div>
+<div class="bar-row"><div class="lbl"><span>Chilled ready meals</span><span class="mono">50%</span></div><div class="bar"><i data-w="50%"></i></div></div>
+<div class="bar-row"><div class="lbl"><span>Confectionery</span><span class="mono">40%</span></div><div class="bar"><i data-w="40%"></i></div></div>
+<div class="bar-row"><div class="lbl"><span>Breweries</span><span class="mono">35%</span></div><div class="bar"><i data-w="35%"></i></div></div>
+<div class="bar-row"><div class="lbl"><span>Liquid milk processing</span><span class="mono">25%</span></div><div class="bar"><i data-w="25%"></i></div></div>
+</div>
+<p class="small muted mt24">Source: Carbon Trust Networks Project (2007); European Commission Joint Research Centre, best environmental management practice for the food and beverage sector.</p>
+</div>
+</div>
+</section>
+
+<section class="sec grain pine" id="cop">
+<div class="cols">
+<div>
+<p class="eyebrow">Efficiency, not alarms</p>
+<h2 class="disp h2">Holding temperature doesn't mean <span class="mint-t">running well</span></h2>
+<p class="lead">A chiller can hold the right temperature while using far more electricity than it should. The measure that shows it is COP, the coefficient of performance.</p>
+<div class="card mt32">
+<p class="mono small mint-t">COP = COOLING DELIVERED ÷ ELECTRICITY USED</p>
+<p>A chiller giving 100 kW of cooling at a COP of 3 draws about 33 kW. The same cooling at a COP of 2 draws 50 kW. Both hold temperature. Only one shows up as a problem on your bill.</p>
+</div>
+<p class="mt24" style="color:var(--on-dark2)">Drag the slider to see what COP does to a load of 100 kW of cooling, running all year (8,760 hours).</p>
+</div>
+<div class="rf-calc" data-reveal>
+<label for="rf-cop"><span>Chiller COP</span><span class="copv" id="rf-copv">3.0</span></label>
+<input id="rf-cop" type="range" min="1.5" max="5" step="0.1" value="3" class="mt16" aria-describedby="rf-note">
+<div class="rf-scale"><span>1.5 · RUNNING BADLY</span><span>5.0 · RUNNING WELL</span></div>
+<div class="rf-flow" aria-hidden="true">
+<div class="cool"><div class="lbl"><span>Cooling delivered</span><span class="mono">100 kW</span></div><div class="trk"><i></i></div></div>
+<div class="elec"><div class="lbl"><span>Electricity drawn</span><span class="mono" id="rf-kw2">33 kW</span></div><div class="trk"><i id="rf-bar" style="width:33%"></i></div></div>
+</div>
+<div class="rf-out" aria-live="polite">
+<div><p class="mono">ELECTRICITY DRAWN</p><p class="readout"><span id="rf-kw">33.3</span><small>kW</small></p></div>
+<div><p class="mono">ELECTRICITY A YEAR</p><p class="readout"><span id="rf-mwh">292</span><small>MWh</small></p></div>
+</div>
+<p class="small mt24" id="rf-note" style="color:var(--on-dark2)">Raising COP from 2.5 to 3.5 on this load saves about 100 MWh a year. Illustrative fixed load; your plant's figures come from measuring it.</p>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<p class="eyebrow">What the agent looks for</p>
+<h2 class="disp h2">Six places refrigeration energy <span class="orange-t">goes to waste</span></h2>
+<p class="lead">None of these trip an alarm. Most can run for years before anyone notices.</p>
+<div class="grid mt48" data-reveal style="grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))">
+<div class="card paper"><p class="mono small green-t">01</p><h3>Running with nothing to cool</h3><p>Chillers and compressors running at nights, weekends and between production runs, when there is no load to serve.</p></div>
+<div class="card paper"><p class="mono small green-t">02</p><h3>Colder than it needs to be</h3><p>Set points left colder than the product needs. Every degree lower makes the plant work harder.</p></div>
+<div class="card paper"><p class="mono small green-t">03</p><h3>Poor part-load running</h3><p>Plant sized for the busiest day, running inefficiently for the rest of the week.</p></div>
+<div class="card paper"><p class="mono small green-t">04</p><h3>Short-cycling and machines fighting</h3><p>Compressors starting and stopping too often, or two machines working against each other.</p></div>
+<div class="card paper"><p class="mono small green-t">05</p><h3>Defrosts and controls set once</h3><p>Defrost timers and control settings left as they were at commissioning, whatever the site does now.</p></div>
+<div class="card paper"><p class="mono small green-t">06</p><h3>Wear and fouling</h3><p>Dirty condensers, refrigerant loss and worn parts that make each kWh deliver less cooling.</p></div>
+</div>
+</section>
+
+<section class="sec paper band">
+<div class="cols wide-left">
+<div>
+<p class="eyebrow">Keep your BMS and your contractor</p>
+<h2 class="disp h2">Your alarms catch breakdowns. <span class="green-t">We catch the waste.</span></h2>
+<p class="lead">Fettl works alongside the systems and people you already have. Fixes often fit into contractor visits you already pay for.</p>
+</div>
+<div class="prompt light" data-reveal style="align-self:flex-end">
+<div class="mono">EMAIL → REFRIGERATION CONTRACTOR · ILLUSTRATIVE</div>
+<p>Chiller 2 and chiller 3 are both running at part load through the night. Please set them to stage, so one runs fully loaded and the other stays off, at next week's service visit.</p>
+</div>
+</div>
+<div class="tbl-wrap mt48" data-reveal>
+<table class="tbl">
+<thead><tr><th></th><th>BMS and alarms</th><th class="us">Fettl</th></tr></thead>
+<tbody>
+<tr><td>Tells you</td><td>A machine has stopped or is out of range</td><td class="us">How much electricity each machine uses for the cooling it gives</td></tr>
+<tr><td>Who acts</td><td>Your team, on top of the day job</td><td class="us">The agent prompts the right person and checks it's done</td></tr>
+<tr><td>Finds</td><td>Breakdowns</td><td class="us">The six kinds of waste</td></tr>
+<tr><td>Proves</td><td>Temperatures held</td><td class="us">kWh saved against a measured baseline</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section class="sec grain dk tech">
+<div class="rf-links cols wide-left" style="align-items:center">
+<div class="rf-quote" data-reveal>
+<p class="eyebrow">From the plant room</p>
+<p class="quote mt24"><span class="ph">[Chris's quote: refrigeration is left to run until it breaks down, and the savings are in everything in between.]</span></p>
+<p class="who" style="color:var(--on-dark2)">Chris Lewington, co-founder. Former head brewer, 13 years in brewing and plant-room engineering.</p>
+</div>
+<a class="card green" href="case-left-handed-giant.html" data-reveal>
+<span class="tag dark">Case study</span>
+<div class="num mt24">27%</div>
+<h3>Left Handed Giant, Bristol</h3>
+<p>Less electricity across the whole site.</p>
+<span class="more">Read the case study →</span>
+</a>
+</div>
+</section>
+
+<section class="sec">
+<div class="cols">
+<div>
+<p class="eyebrow">Refrigeration FAQ</p>
+<h2 class="disp h2">Questions from <span class="green-t">plant rooms</span></h2>
+<p class="lead">More answers on the <a class="link" href="faq.html">FAQ page</a>.</p>
+</div>
+<div class="faq" data-reveal>
+<details><summary>How much energy does a chiller use?</summary><div><p>Its cooling output divided by its COP. A chiller delivering 100 kW of cooling at a COP of 3 draws about 33 kW of electricity. If the COP drops, the same cooling costs more.</p></div></details>
+<details><summary>How do you measure chiller efficiency?</summary><div><p>By its COP in use: the cooling it delivers divided by the electricity it uses, measured as it runs. Datasheets give an EER at one test point, and process chillers carry an SEPR seasonal rating.</p><p>A datasheet tells you what a chiller can do. Measuring tells you what it's doing.</p></div></details>
+<details><summary>Does Fettl replace our contractor or BMS?</summary><div><p>No. We work alongside both. Your BMS keeps watching for breakdowns, and your contractor makes the fixes, often in visits you already pay for.</p></div></details>
+<details><summary>Will fitting sensors stop production?</summary><div><p>No. Sensors go on while the plant runs, on any make of chiller or compressor, with their own connection off your IT network.</p></div></details>
+<details><summary>What does it cost?</summary><div><p>Nothing up front. We fit the sensors at no cost, and invoice half the verified saving, after it shows up on our meters. No saving, no invoice. <a class="link" href="pricing.html">How you pay →</a></p></div></details>
+</div>
+</div>
+</section>
+
+<section class="sec paper band">
+<p class="eyebrow">Read next</p>
+<div class="rf-links grid mt24" data-reveal>
+<a class="card" href="cold-storage.html"><span class="tag">Sector</span><h3>Cold storage</h3><p>Refrigeration that runs every hour of the year.</p><span class="more">Read it →</span></a>
+<a class="card" href="meat-and-poultry.html"><span class="tag">Sector</span><h3>Meat and poultry</h3><p>Chillers, blast freezers and wash-down running round the clock.</p><span class="more">Read it →</span></a>
+<a class="card" href="compressed-air.html"><span class="tag">System</span><h3>Compressed air</h3><p>19% less energy on the compressed air we changed.</p><span class="more">Read it →</span></a>
+</div>
+</section>
+
+<script>
+(function () {
+  var s = document.getElementById('rf-cop');
+  if (!s) return;
+  var v = document.getElementById('rf-copv'), kw = document.getElementById('rf-kw'),
+      kw2 = document.getElementById('rf-kw2'), mwh = document.getElementById('rf-mwh'),
+      bar = document.getElementById('rf-bar');
+  function upd() {
+    var cop = parseFloat(s.value), p = 100 / cop;
+    v.textContent = cop.toFixed(1);
+    kw.textContent = p.toFixed(1);
+    kw2.textContent = Math.round(p) + ' kW';
+    mwh.textContent = Math.round(p * 8760 / 1000).toLocaleString('en-GB');
+    bar.style.width = p + '%';
+  }
+  s.addEventListener('input', upd);
+  upd();
+})();
+</script>

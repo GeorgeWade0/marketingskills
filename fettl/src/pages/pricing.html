@@ -1,0 +1,261 @@
+<!--
+title: Fettl pricing: nothing up front, half the verified saving after
+description: Fettl fits sensors and runs the energy agent at no cost. Once a saving is verified on our meters, we invoice half of it. No saving, no invoice.
+nav: pricing
+-->
+<style>
+.pr-calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;align-items:stretch}
+.pr-panel{border:1px solid rgba(255,255,255,.12);border-radius:var(--r-lg);padding:32px;background:rgba(255,255,255,.03)}
+.pr-spend{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px}
+.pr-scale{display:flex;justify-content:space-between;font-size:12px;color:var(--on-dark2)}
+.pr-outs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--dark-line);border:1px solid var(--dark-line);border-radius:var(--r);overflow:hidden}
+.pr-outs>div{background:var(--pine);padding:22px 20px}
+.pr-outs .lab{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--on-dark2)}
+.pr-outs .readout{font-size:clamp(36px,4vw,56px);margin-top:10px}
+.pr-split{display:flex;height:40px;border-radius:12px;overflow:hidden;margin-top:24px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+.pr-split span{display:flex;align-items:center;padding:0 14px;white-space:nowrap;overflow:hidden}
+.pr-split .keep{background:var(--mint);color:var(--pine);flex:1}
+.pr-split .inv{background:#fff;color:var(--ink);flex:1}
+.pr-split .rest{background:rgba(255,255,255,.08);color:var(--on-dark2)}
+.pr-legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:12px;font-size:13px;color:var(--on-dark2)}
+.pr-legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.pr-eq{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;align-items:stretch}
+.pr-eq .card{display:flex;flex-direction:column;justify-content:space-between;min-height:220px}
+.pr-months{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;align-items:end;height:220px;margin-top:24px}
+.pr-months div{display:flex;align-items:flex-end;gap:3px;height:100%}
+.pr-months b{display:block;flex:1;border-radius:4px 4px 0 0;background:var(--green)}
+.pr-months b.inv{background:var(--ink)}
+.pr-months b.base{background:var(--line);border-radius:4px 4px 0 0}
+.pr-mlab{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;margin-top:8px;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);text-align:center}
+.pr-big{font-family:Archivo,sans-serif;font-stretch:72%;font-weight:800;letter-spacing:-.02em;line-height:.85;text-transform:uppercase;font-size:clamp(72px,9vw,136px)}
+@media (max-width:640px){.pr-tbl table.tbl{min-width:0;font-size:14px}.pr-tbl .tbl th,.pr-tbl .tbl td{padding:12px 10px}.pr-panel{padding:22px}.pr-months{height:160px;gap:3px}.pr-mlab{gap:3px;font-size:10px}.pr-split{font-size:10px}}
+</style>
+
+<section class="hero grain dots">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>Pricing</span></nav>
+<div class="hero-split">
+<div>
+<h1 class="disp h1">Save first. <span class="hl">Pay from the saving.</span></h1>
+<p class="lead">We fit the sensors and run the agent at no cost. When a saving shows up on our meters, we split it 50/50 and invoice our half, after it's made. If nothing is saved, nothing is invoiced.</p>
+<div class="btns"><a class="btn btn-dark" href="contact.html">Check if your site qualifies</a><a class="btn btn-light" href="#calculator">Work out your split</a></div>
+</div>
+<div>
+<dl class="facts">
+<div><dt>Up front</dt><dd>£0</dd></div>
+<div><dt>Sensors and fitting</dt><dd>On us</dd></div>
+<div><dt>Our share</dt><dd>50% of the verified saving</dd></div>
+<div><dt>When we invoice</dt><dd>After the saving</dd></div>
+</dl>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<p class="eyebrow">A worked example</p>
+<h2 class="disp h2">Save £100k. <span class="green-t">Keep £50k.</span></h2>
+<p class="lead">The sum is the same at every site. Your saving is measured on our meters, then split down the middle.</p>
+<div class="pr-eq mt48" data-reveal>
+<div class="card paper"><p class="mono small muted">01 · VERIFIED SAVING</p><div class="num">£100k</div><p>Less spent on electricity than your baseline, measured on our meters.</p></div>
+<div class="card green"><p class="mono small">02 · YOU KEEP</p><div class="num">£50k</div><p>Half the saving stays with you, from the first month.</p></div>
+<div class="card dark"><p class="mono small" style="color:var(--mint)">03 · FETTL INVOICES</p><div class="num">£50k</div><p>Our half, invoiced after the saving has shown up. Never before.</p></div>
+</div>
+<p class="small muted mt24">Example figures. Your share is half of whatever we verify, large or small.</p>
+</section>
+
+<section class="sec grain pine" id="calculator">
+<div class="cols wide-left">
+<div>
+<p class="eyebrow">Calculator</p>
+<h2 class="disp h2">What would <span class="mint-t">your split</span> look like?</h2>
+</div>
+<div>
+<p class="lead" style="margin-top:14px">Move the slider to your annual electricity spend. Pick our average result or our best site to see the range.</p>
+</div>
+</div>
+<div class="pr-calc mt48" data-reveal>
+<div class="pr-panel">
+<label for="pr-spend" class="pr-spend"><span class="mono small" style="color:var(--on-dark2)">ANNUAL ELECTRICITY SPEND</span><span class="readout" id="pr-spend-out">£1M</span></label>
+<input id="pr-spend" type="range" min="0" max="100" step="1" value="50" class="mt16" aria-describedby="pr-scale">
+<div class="pr-scale" id="pr-scale"><span>£100k</span><span>£10M</span></div>
+<p class="mono small mt32" style="color:var(--on-dark2)">WHOLE-SITE CUT</p>
+<div class="seg mt8" data-seg id="pr-seg">
+<button type="button" value="0.11" aria-pressed="true">Our average · 11%</button>
+<button type="button" value="0.27" aria-pressed="false">Our best site · 27%</button>
+</div>
+<p class="small mt16" style="color:var(--on-dark2)">11% is the average whole-site cut across <span class="ph">[N] sites, [PERIOD]</span>. 27% is Left Handed Giant, Bristol. Your figure comes from a survey of your plant.</p>
+</div>
+<div class="pr-panel">
+<div class="pr-outs">
+<div><p class="lab">Saving a year</p><p class="readout mint-t" id="pr-save">£110k</p></div>
+<div><p class="lab">You keep</p><p class="readout" id="pr-keep">£55k</p></div>
+<div><p class="lab">Fettl invoice</p><p class="readout" id="pr-inv">£55k</p></div>
+</div>
+<div class="pr-split" role="img" id="pr-bar" aria-label="Split of your electricity spend">
+<span class="rest" id="pr-bar-rest"></span>
+<span class="keep" id="pr-bar-keep"></span>
+<span class="inv" id="pr-bar-inv"></span>
+</div>
+<div class="pr-legend">
+<span><i style="background:rgba(255,255,255,.25)"></i>Electricity you still buy <b id="pr-l-rest" style="color:var(--on-dark)">£890k</b></span>
+<span><i style="background:var(--mint)"></i>You keep <b id="pr-l-keep" style="color:var(--on-dark)">£55k</b></span>
+<span><i style="background:#fff"></i>Fettl invoice <b id="pr-l-inv" style="color:var(--on-dark)">£55k</b></span>
+</div>
+<p class="small mt24" style="color:var(--on-dark2)">With our invoice paid, you'd spend <b id="pr-net" style="color:var(--on-dark)">£945k</b> a year on electricity instead of <b id="pr-was" style="color:var(--on-dark)">£1M</b>.</p>
+<a class="btn btn-mint mt24" href="contact.html">Get the real figure for my site →</a>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="cols">
+<div>
+<p class="eyebrow">Your first year</p>
+<h2 class="disp h2">The saving lands first. <span class="hl">The invoice follows.</span></h2>
+<p class="lead">You see the saving on your bill before we ask for anything. The chart shows the order of events, not a forecast for your site.</p>
+<div class="mt32" data-reveal>
+<div class="pr-months" aria-hidden="true">
+<div><b class="base" style="height:5%"></b></div>
+<div><b class="base" style="height:5%"></b></div>
+<div><b style="height:30%"></b><b class="inv" style="height:0%"></b></div>
+<div><b style="height:45%"></b><b class="inv" style="height:15%"></b></div>
+<div><b style="height:55%"></b><b class="inv" style="height:22.5%"></b></div>
+<div><b style="height:60%"></b><b class="inv" style="height:27.5%"></b></div>
+<div><b style="height:62%"></b><b class="inv" style="height:30%"></b></div>
+<div><b style="height:64%"></b><b class="inv" style="height:31%"></b></div>
+<div><b style="height:65%"></b><b class="inv" style="height:32%"></b></div>
+<div><b style="height:66%"></b><b class="inv" style="height:32.5%"></b></div>
+<div><b style="height:66%"></b><b class="inv" style="height:33%"></b></div>
+<div><b style="height:67%"></b><b class="inv" style="height:33%"></b></div>
+</div>
+<div class="pr-mlab" aria-hidden="true"><span>M1</span><span>M2</span><span>M3</span><span>M4</span><span>M5</span><span>M6</span><span>M7</span><span>M8</span><span>M9</span><span>M10</span><span>M11</span><span>M12</span></div>
+<div class="pr-legend" style="color:var(--muted)">
+<span><i style="background:var(--line)"></i>Fit and baseline</span>
+<span><i style="background:var(--green)"></i>Saving that month</span>
+<span><i style="background:var(--ink)"></i>Fettl invoice: half a saving already made</span>
+</div>
+<p class="small muted mt16">ILLUSTRATIVE. Timings depend on your site and are agreed before we fit anything.</p>
+</div>
+</div>
+<ol class="tl" data-reveal>
+<li class="on"><p class="when">Week 1</p><h3>Fit, at no cost</h3><p>Sensors go on your chillers, compressors and heaters without stopping production.</p></li>
+<li class="on"><p class="when">First weeks</p><h3>Baseline</h3><p>We measure how each machine runs before anything changes. <span class="ph">[Baseline length to confirm]</span></p></li>
+<li class="on"><p class="when">From then on</p><h3>Prompts and fixes</h3><p>The agent sends prompts. Your team and contractors make the changes, and the saving starts to show.</p></li>
+<li><p class="when">After the saving</p><h3>First invoice</h3><p>We verify the saving on our meters and invoice half of it. Billing runs <span class="ph">[monthly or annually in arrears, to confirm]</span>.</p></li>
+<li><p class="when">Every month after</p><h3>Keep saving</h3><p>The agent keeps watching, so new waste gets caught before it builds up on your bill.</p></li>
+</ol>
+</div>
+</section>
+
+<section class="sec paper band">
+<p class="eyebrow">The comparison</p>
+<h2 class="disp h2">Buying monitoring <span class="green-t">vs Fettl</span></h2>
+<p class="lead">Most monitoring is sold as kit plus a subscription. You carry the cost, and someone on your team has to find the waste.</p>
+<div class="tbl-wrap pr-tbl mt48" data-reveal>
+<table class="tbl">
+<thead><tr><th></th><th class="us">Fettl</th><th>Buying monitoring</th></tr></thead>
+<tbody>
+<tr><td>Cost up front</td><td class="us">Nothing</td><td>Sensors, fitting and set-up, paid before you see any data</td></tr>
+<tr><td>Ongoing cost</td><td class="us">Half the verified saving, invoiced after</td><td>A subscription, whether it saves anything or not</td></tr>
+<tr><td>Who finds the waste</td><td class="us">The agent, checked by our engineers, with a prompt to the right person</td><td>Your team, if they have time to read the data</td></tr>
+<tr><td>Who looks after the sensors</td><td class="us">We do</td><td>You</td></tr>
+<tr><td>Who proves the saving</td><td class="us">We do, against a baseline on our own meters</td><td>You, if anyone</td></tr>
+<tr><td>Risk if nothing is saved</td><td class="us">No saving, no invoice</td><td>You've paid for the kit and the subscription</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section class="sec grain dk tech">
+<div class="cols">
+<div>
+<p class="eyebrow">Our promise</p>
+<p class="pr-big mt24">No saving,<br><span class="mint-t">no invoice.</span></p>
+</div>
+<div>
+<p class="lead" style="margin-top:0">We only earn when you save. That keeps us honest about which sites we take on and keeps the agent pointed at the changes worth making.</p>
+<div class="grid mt32" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
+<div class="card"><span class="tag dark">Before we fit</span><h3>A site survey</h3><p>Chris or Will looks at your plant and your electricity data and tells you if Fettl will pay for itself. If it won't, we say so.</p></div>
+<div class="card"><span class="tag dark">Every invoice</span><h3>Shown machine by machine</h3><p>Finance sees the saving to date on the dashboard, and what the next invoice will be, before it arrives.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="cols">
+<div>
+<p class="eyebrow">The fine print</p>
+<h2 class="disp h2">Terms we'll put <span class="hl">in writing</span></h2>
+<p class="lead">These are agreed with you before we fit anything, and set out in the agreement.</p>
+</div>
+<div class="grid g2" data-reveal style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+<div class="card paper"><p class="mono small green-t">TERM</p><h3>How long it runs</h3><p>The agreement runs for <span class="ph">[contract term]</span>.</p></div>
+<div class="card paper"><p class="mono small green-t">EXIT</p><h3>If you want to stop</h3><p>You can end it <span class="ph">[exit terms, notice period and what happens to the sensors]</span>.</p></div>
+<div class="card paper"><p class="mono small green-t">BASELINE</p><h3>How the saving is measured</h3><p>We measure each machine before any change, then adjust for <span class="ph">[how the baseline is normalised for output and weather]</span>.</p></div>
+<div class="card paper"><p class="mono small green-t">BILLING</p><h3>When invoices arrive</h3><p>We invoice <span class="ph">[monthly or annually]</span> in arrears, for savings already verified.</p></div>
+</div>
+</div>
+</section>
+
+<section class="sec paper band">
+<div class="cols">
+<div>
+<p class="eyebrow">Money questions</p>
+<h2 class="disp h2">What finance <span class="green-t">asks us</span></h2>
+<a class="btn btn-light mt32" href="faq.html">All questions →</a>
+</div>
+<div class="faq" data-reveal>
+<details><summary>What do we pay up front?</summary><div><p>Nothing. We supply, fit and maintain the sensors and run the agent at no cost to you.</p></div></details>
+<details><summary>When do we pay, and how much?</summary><div><p>After the saving has happened. We invoice half of the verified saving: save £100,000 and we invoice £50,000.</p></div></details>
+<details><summary>What if the saving is small, or nothing?</summary><div><p>Then our invoice is small, or there isn't one. We only invoice half of what we verify on our meters.</p></div></details>
+<details><summary>Will the fixes cost us extra?</summary><div><p>Most changes are made by your own staff or by the contractors you already use, in visits you already pay for. The agent times prompts to fit those visits.</p></div></details>
+<details><summary>How is the saving verified?</summary><div><p>Against a baseline measured on our own meters before any change. <span class="ph">[Method: how output and weather are accounted for]</span></p></div></details>
+<details><summary>How long does the agreement run?</summary><div><p><span class="ph">[Contract term and exit terms]</span></p></div></details>
+</div>
+</div>
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var range = document.getElementById('pr-spend');
+  var seg = document.getElementById('pr-seg');
+  var base = window.fettlMoney || function (n) { return '£' + Math.round(n); };
+  // Show one decimal for small thousands (£5.5k), so the two halves add up.
+  var money = function (n) { return (n >= 1e3 && n < 1e4) ? '£' + (Math.round(n / 100) / 10) + 'k' : base(n); };
+  var rate = 0.11;
+  var MIN = 1e5, MAX = 1e7;
+
+  // Log scale: 0 → £100k, 50 → £1M, 100 → £10M. Rounded to tidy steps.
+  function spend() {
+    var v = MIN * Math.pow(MAX / MIN, range.value / 100);
+    var step = v < 1e6 ? 1e4 : 1e5;
+    return Math.round(v / step) * step;
+  }
+
+  function update() {
+    var s = spend();
+    var save = s * rate;
+    var half = save / 2;
+    document.getElementById('pr-spend-out').textContent = money(s);
+    document.getElementById('pr-save').textContent = money(save);
+    document.getElementById('pr-keep').textContent = money(half);
+    document.getElementById('pr-inv').textContent = money(half);
+    document.getElementById('pr-net').textContent = money(s - half);
+    document.getElementById('pr-was').textContent = money(s);
+    document.getElementById('pr-l-rest').textContent = money(s - save);
+    document.getElementById('pr-l-keep').textContent = money(half);
+    document.getElementById('pr-l-inv').textContent = money(half);
+    var restPct = (1 - rate) * 100, halfPct = rate * 50;
+    document.getElementById('pr-bar-rest').style.flex = '0 0 ' + restPct + '%';
+    document.getElementById('pr-bar-keep').style.flex = '0 0 ' + halfPct + '%';
+    document.getElementById('pr-bar-inv').style.flex = '0 0 ' + halfPct + '%';
+    range.setAttribute('aria-valuetext', money(s) + ' a year');
+    document.getElementById('pr-bar').setAttribute('aria-label',
+      'Of ' + money(s) + ': ' + money(s - save) + ' still spent, ' + money(half) + ' you keep, ' + money(half) + ' invoiced by Fettl');
+  }
+
+  range.addEventListener('input', update);
+  seg.addEventListener('segchange', function (e) { rate = parseFloat(e.detail); update(); });
+  update();
+});
+</script>

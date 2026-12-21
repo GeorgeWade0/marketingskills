@@ -132,6 +132,7 @@ def page(meta, body):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
 <title>{meta['title']}</title>
 <meta name="description" content="{meta['description']}">
 <meta property="og:title" content="{meta['title']}">
@@ -182,6 +183,7 @@ def home():
     src = src.replace("<body>", "<body>\n" + CONCEPT.replace('class="ph"', 'style="background:#FEF3C7;color:#6B5200;padding:0 4px;border-radius:4px"')
                       .replace('class="concept"', 'style="background:#121512;color:#B6C2BA;font-size:12px;text-align:center;padding:8px 16px;font-family:\'JetBrains Mono\',monospace"')
                       .replace("<b>", '<b style="color:#6EE7A0;font-weight:500">'), 1)
+    src = src.replace("<head>", '<head>\n<meta name="robots" content="noindex, nofollow">', 1)
     return src
 
 

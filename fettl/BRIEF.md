@@ -77,3 +77,35 @@ FETTL_OUT=/tmp/<your-dir>/site python3 fettl/build.py
 ```
 
 Ignore "broken links" for pages other agents are writing. Then render each page you wrote at 390 px (iPhone 13) and 1440 px with Playwright (`require('playwright')` works; Chromium is installed) and look at the screenshots: no sideways scroll, nothing clipped, no overlapping text. Scan your copy for the banned words and for "—".
+
+## Audience: facilities managers (copy pass 2)
+
+The main reader is the **facilities manager** (or site engineer, maintenance manager, operations manager) at a food, drink or cold-storage site. The copy must make it as easy as possible for them to say yes, and to take it to their MD or finance director.
+
+What a facilities manager is thinking (general knowledge about the role, not Fettl facts):
+- "Will it disrupt production?" Downtime and food-safety temperatures come before energy.
+- "Is this more work for me?" They are already stretched. Another dashboard to check is a cost, not a benefit.
+- "What do my contractors have to do?" They manage refrigeration, compressor and electrical contractors on service (PPM) contracts and call-outs.
+- "Does it touch our BMS, our controls or our IT?" They own the risk if something goes wrong.
+- "How do I get it approved?" No capital request is a big help. They need something they can forward to finance.
+- "How do I show it worked?" They report energy and cost to the MD or finance.
+
+How to write for them:
+1. **Lead with their job:** keep the plant running and the bill down, with no extra work and no capital spend. The company-level problem (energy is one of the biggest costs, prices you can't control) still belongs on the homepage, but say it from where they sit: finance asks them why the bill went up.
+2. **Answer the first questions early and plainly:** no production stop; sensors fitted by Fettl; separate connection off the IT network; the BMS stays as it is; Fettl never changes plant settings itself, your team or contractor does; how the saving is measured; what it costs (nothing up front, half the verified saving, after).
+3. **Write prompts like work orders:** the machine, the fault, the action, who does it, when (for example at the next service visit). Labelled ILLUSTRATIVE.
+4. **Use their words:** plant, plant room, set point, out of hours, service visit, PPM, call-out, contractor, BMS, sub-meter, kWh, energy report. Explain once that "the agent" is Fettl's monitoring software. Say "how much each machine used before any change" alongside the word "baseline".
+5. **Headings state the answer**, not a slogan: "Fitted without stopping production" beats "Zero disruption". Keep display headings short.
+6. **Scannable:** paragraphs of 1 to 3 sentences, digits for numbers, one idea per card.
+7. **One main action everywhere:** "Check if your site qualifies" (goes to contact.html). Secondary: "How the 50/50 works" (pricing.html).
+8. **Keep every fact and placeholder.** Do not add new facts, numbers, customers, guarantees, certifications, accreditations, or claims about RAMS, insurance or response times. If a facilities manager would need a fact Fettl hasn't given (for example RAMS for fitters, how long fitting takes), add a specific placeholder.
+
+### AI-tells check (required)
+
+The full list is at `/root/.claude/plugins/synced/c39122b8-2f3f-432e-a901-4b2875b0396c_561b4ae9-000a-45dd-9779-03f18a1633e6/ai-tells/skills/ai-tells/references/ai-tells-list.md`. Read it in full before you write, and check each new phrase against it as you write: rewrites are where new tells get in. In particular: no em dashes; no "lands"/"matters"; no "nobody watches"/"most sites miss"; no "heavy lifting", "lives in", "wearing", "in disguise"; no self-labelling ("a straight answer", "honest", "simple", "clear"); no "X doesn't mean Y" or "not just X, but Y" slogans; no epigram closers ("which is why..."); no "quiet/quietly". Use real, varied days in examples, not "Tuesday" every time.
+
+Then run the scanner and read every hit in context:
+
+```bash
+python3 fettl/scan_tells.py <page-name>
+```

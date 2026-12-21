@@ -200,6 +200,8 @@ def main():
         names.append(p.name)
     (OUT / "index.html").write_text(home())
     names.append("index.html")
+    import variants
+    names += variants.make(OUT)
     # Check that every local link points at a page that exists.
     missing = set()
     for n in names:

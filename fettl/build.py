@@ -173,7 +173,7 @@ def home():
         "@media (max-width:760px){.f2 .hide-sm{display:none!important}}",
         "@media (max-width:760px){.f2 .hide-sm{display:none!important}}\n"
         "@media (max-width:900px){.f2 .navlinks{order:3;flex-basis:100%;justify-content:flex-start!important;"
-        "overflow-x:auto;gap:22px!important;scrollbar-width:none}.f2 .navlinks::-webkit-scrollbar{display:none}"
+        "overflow-x:auto;gap:22px!important;scrollbar-width:none}.f2 .navlinks::-webkit-scrollbar{display:none}.f2 .navlinks{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}"
         ".f2 nav{gap:10px 16px!important}}", 1)
     # Footer: add the page links.
     src = src.replace(

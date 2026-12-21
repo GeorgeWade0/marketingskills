@@ -50,6 +50,10 @@
 .rf-quote{border-left:4px solid var(--mint);padding-left:28px}
 .rf-links a.card>.tag{align-self:flex-start}
 @media (min-width:641px){.rf-facts{grid-template-columns:repeat(3,1fr)}}
+.rf-fix{margin-top:14px;padding-top:12px;border-top:1px solid var(--line2);font-size:15px}
+.rf-fix b{display:block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:500;letter-spacing:.06em;color:var(--green-ink)}
+.rf-wo{display:grid;grid-template-columns:auto 1fr;gap:4px 12px}
+.rf-wo b{padding-top:3px;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 </style>
 
 <section class="hero grain dots">
@@ -57,7 +61,8 @@
 <div class="hero-split">
 <div>
 <h1 class="disp h1">Chiller and refrigeration monitoring for <span class="hl">food and drink sites</span></h1>
-<p class="lead">Refrigeration is usually the biggest load on a food or drink site's electricity bill, and the one nobody watches until it breaks. We measure every chiller and compressor. The agent finds the waste and prompts your team and contractor. We take half the verified saving, after.</p>
+<p class="lead">Refrigeration is usually the biggest load on a food or drink site's electricity bill. Your BMS tells you when a chiller trips or a cold room goes out of range. Fettl measures how much electricity each chiller and compressor uses for the cooling it gives.</p>
+<p class="mt16">When Fettl's monitoring software (the agent) finds waste, it sends a work order to your team or refrigeration contractor. Nothing up front; we invoice half the verified saving, after.</p>
 <div class="btns"><a class="btn btn-dark" href="contact.html">Check if your site qualifies</a><a class="btn btn-light" href="#cop">Try the COP calculator</a></div>
 </div>
 <div data-reveal>
@@ -69,6 +74,9 @@
 <div><dt>Plant</dt><dd>Any make</dd></div>
 <div><dt>Fitting</dt><dd>Without stopping production</dd></div>
 <div><dt>Up front</dt><dd>Nothing</dd></div>
+<div><dt>Your BMS</dt><dd>Unchanged</dd></div>
+<div><dt>Network</dt><dd>Off your IT</dd></div>
+<div><dt>Settings</dt><dd>Your team changes them</dd></div>
 </dl>
 </div>
 </div>
@@ -77,9 +85,9 @@
 <section class="sec blueprint">
 <div class="cols">
 <div>
-<p class="eyebrow">How much goes on cooling</p>
+<p class="eyebrow">Share of site electricity</p>
 <h2 class="disp h2">How much of your electricity <span class="hl">goes on cooling</span></h2>
-<p class="lead">On many food and drink sites, refrigeration is the single biggest user of electricity. A small gain in how well it runs shows up across the whole bill.</p>
+<p class="lead">On many food and drink sites, refrigeration is the single biggest user of electricity. A small gain in how well it runs cuts the whole site's bill.</p>
 </div>
 <div class="card" data-reveal>
 <p class="mono small green-t">SHARE OF SITE ELECTRICITY USED FOR REFRIGERATION</p>
@@ -98,12 +106,12 @@
 <section class="sec grain pine" id="cop">
 <div class="cols">
 <div>
-<p class="eyebrow">Efficiency, not alarms</p>
-<h2 class="disp h2">Holding temperature doesn't mean <span class="mint-t">running well</span></h2>
-<p class="lead">A chiller can hold the right temperature while using far more electricity than it should. The measure that shows it is COP, the coefficient of performance.</p>
+<p class="eyebrow">Chiller efficiency (COP)</p>
+<h2 class="disp h2">A chiller in range can still <span class="mint-t">waste electricity</span></h2>
+<p class="lead">A chiller can keep product at temperature while using far more electricity than it should. COP, the coefficient of performance, shows how much.</p>
 <div class="card mt32">
 <p class="mono small mint-t">COP = COOLING DELIVERED ÷ ELECTRICITY USED</p>
-<p>A chiller giving 100 kW of cooling at a COP of 3 draws about 33 kW. The same cooling at a COP of 2 draws 50 kW. Both hold temperature. Only one shows up as a problem on your bill.</p>
+<p>A chiller giving 100 kW of cooling at a COP of 3 draws about 33 kW. The same cooling at a COP of 2 draws 50 kW. Both keep the product at temperature, and the second uses about 17 kW more for every hour it runs.</p>
 </div>
 <p class="mt24" style="color:var(--on-dark2)">Drag the slider to see what COP does to a load of 100 kW of cooling, running all year (8,760 hours).</p>
 </div>
@@ -127,27 +135,28 @@
 <section class="sec">
 <p class="eyebrow">What the agent looks for</p>
 <h2 class="disp h2">Six places refrigeration energy <span class="orange-t">goes to waste</span></h2>
-<p class="lead">None of these trip an alarm. Most can run for years before anyone notices.</p>
+<p class="lead">None of these trips a BMS alarm, because the product stays in temperature. Each one shows up in the electricity a machine draws for the cooling it gives.</p>
 <div class="grid mt48" data-reveal style="grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))">
-<div class="card paper"><p class="mono small green-t">01</p><h3>Running with nothing to cool</h3><p>Chillers and compressors running at nights, weekends and between production runs, when there is no load to serve.</p></div>
-<div class="card paper"><p class="mono small green-t">02</p><h3>Colder than it needs to be</h3><p>Set points left colder than the product needs. Every degree lower makes the plant work harder.</p></div>
-<div class="card paper"><p class="mono small green-t">03</p><h3>Poor part-load running</h3><p>Plant sized for the busiest day, running inefficiently for the rest of the week.</p></div>
-<div class="card paper"><p class="mono small green-t">04</p><h3>Short-cycling and machines fighting</h3><p>Compressors starting and stopping too often, or two machines working against each other.</p></div>
-<div class="card paper"><p class="mono small green-t">05</p><h3>Defrosts and controls set once</h3><p>Defrost timers and control settings left as they were at commissioning, whatever the site does now.</p></div>
-<div class="card paper"><p class="mono small green-t">06</p><h3>Wear and fouling</h3><p>Dirty condensers, refrigerant loss and worn parts that make each kWh deliver less cooling.</p></div>
+<div class="card paper"><p class="mono small green-t">01</p><h3>Running with nothing to cool</h3><p>Chillers and compressors running at nights, weekends and between production runs, when there is no load to serve.</p><p class="rf-fix"><b>USUAL FIX</b>Time schedules or load-based staging, set by your controls or refrigeration contractor.</p></div>
+<div class="card paper"><p class="mono small green-t">02</p><h3>Colder than it needs to be</h3><p>Set points left colder than the product needs. Every degree lower makes the plant work harder.</p><p class="rf-fix"><b>USUAL FIX</b>Your team checks the set point against the product spec and your food-safety limits, then raises it in steps.</p></div>
+<div class="card paper"><p class="mono small green-t">03</p><h3>Poor part-load running</h3><p>Plant sized for the busiest day, running inefficiently for the rest of the week.</p><p class="rf-fix"><b>USUAL FIX</b>Change the staging so fewer machines run, each closer to full load.</p></div>
+<div class="card paper"><p class="mono small green-t">04</p><h3>Short-cycling and machines fighting</h3><p>Compressors starting and stopping too often, or two machines working against each other.</p><p class="rf-fix"><b>USUAL FIX</b>Your contractor resets the sequencing or control band at the next service visit.</p></div>
+<div class="card paper"><p class="mono small green-t">05</p><h3>Defrosts and controls set once</h3><p>Defrost timers and control settings left as they were at commissioning, whatever the site does now.</p><p class="rf-fix"><b>USUAL FIX</b>Match defrosts and settings to how the cold rooms are used now.</p></div>
+<div class="card paper"><p class="mono small green-t">06</p><h3>Wear and fouling</h3><p>Dirty condensers, refrigerant loss and worn parts that make each kWh deliver less cooling.</p><p class="rf-fix"><b>USUAL FIX</b>Clean the condenser, leak-test and repair, often in a PPM visit you already pay for.</p></div>
 </div>
 </section>
 
 <section class="sec paper band">
 <div class="cols wide-left">
 <div>
-<p class="eyebrow">Keep your BMS and your contractor</p>
-<h2 class="disp h2">Your alarms catch breakdowns. <span class="green-t">We catch the waste.</span></h2>
-<p class="lead">Fettl works alongside the systems and people you already have. Fixes often fit into contractor visits you already pay for.</p>
+<p class="eyebrow">Your BMS and service contract</p>
+<h2 class="disp h2">Works alongside your <span class="green-t">BMS and contractor</span></h2>
+<p class="lead">Your BMS keeps running alarms and temperature logs as it does now. Fettl adds a meter reading on each machine, and turns what it finds into work orders your contractor can pick up, often at a service visit you already pay for.</p>
+<p class="mt16 small muted">Can Fettl data feed your BMS or energy reports? <span class="ph">[Data export to BMS or reporting tools: to confirm]</span></p>
 </div>
 <div class="prompt light" data-reveal style="align-self:flex-end">
-<div class="mono">EMAIL → REFRIGERATION CONTRACTOR · ILLUSTRATIVE</div>
-<p>Chiller 2 and chiller 3 are both running at part load through the night. Please set them to stage, so one runs fully loaded and the other stays off, at next week's service visit.</p>
+<div class="mono">WORK ORDER · EMAIL → REFRIGERATION CONTRACTOR · ILLUSTRATIVE</div>
+<p class="rf-wo"><b>Machine</b><span>Chillers 2 and 3</span><b>Fault</b><span>Both at part load every night, 22:00 to 06:00</span><b>Action</b><span>Stage them so one runs fully loaded and the other stays off</span><b>Who</b><span>Refrigeration contractor</span><b>When</b><span>At the PPM visit on Thursday 14th</span></p>
 </div>
 </div>
 <div class="tbl-wrap mt48" data-reveal>
@@ -155,9 +164,10 @@
 <thead><tr><th></th><th>BMS and alarms</th><th class="us">Fettl</th></tr></thead>
 <tbody>
 <tr><td>Tells you</td><td>A machine has stopped or is out of range</td><td class="us">How much electricity each machine uses for the cooling it gives</td></tr>
-<tr><td>Who acts</td><td>Your team, on top of the day job</td><td class="us">The agent prompts the right person and checks it's done</td></tr>
+<tr><td>Changes settings</td><td>Your team, through your controls</td><td class="us">Never. Your team or contractor makes every change</td></tr>
+<tr><td>Who acts</td><td>Your team, on top of the day job</td><td class="us">The agent sends a work order to the right person, then checks the meter to see it's done</td></tr>
 <tr><td>Finds</td><td>Breakdowns</td><td class="us">The six kinds of waste</td></tr>
-<tr><td>Proves</td><td>Temperatures held</td><td class="us">kWh saved against a measured baseline</td></tr>
+<tr><td>Proves</td><td>Temperatures held</td><td class="us">kWh saved against how much each machine used before any change</td></tr>
 </tbody>
 </table>
 </div>
@@ -189,10 +199,12 @@
 </div>
 <div class="faq" data-reveal>
 <details><summary>How much energy does a chiller use?</summary><div><p>Its cooling output divided by its COP. A chiller delivering 100 kW of cooling at a COP of 3 draws about 33 kW of electricity. If the COP drops, the same cooling costs more.</p></div></details>
-<details><summary>How do you measure chiller efficiency?</summary><div><p>By its COP in use: the cooling it delivers divided by the electricity it uses, measured as it runs. Datasheets give an EER at one test point, and process chillers carry an SEPR seasonal rating.</p><p>A datasheet tells you what a chiller can do. Measuring tells you what it's doing.</p></div></details>
-<details><summary>Does Fettl replace our contractor or BMS?</summary><div><p>No. We work alongside both. Your BMS keeps watching for breakdowns, and your contractor makes the fixes, often in visits you already pay for.</p></div></details>
-<details><summary>Will fitting sensors stop production?</summary><div><p>No. Sensors go on while the plant runs, on any make of chiller or compressor, with their own connection off your IT network.</p></div></details>
-<details><summary>What does it cost?</summary><div><p>Nothing up front. We fit the sensors at no cost, and invoice half the verified saving, after it shows up on our meters. No saving, no invoice. <a class="link" href="pricing.html">How you pay →</a></p></div></details>
+<details><summary>How do you measure chiller efficiency?</summary><div><p>By its COP in use: the cooling it delivers divided by the electricity it uses, measured as it runs. Datasheets give an EER at one test point, and process chillers carry an SEPR seasonal rating.</p><p>Measuring in use also picks up your load pattern, your control settings and the condition of the plant.</p></div></details>
+<details><summary>Could a prompt put our food-safety temperatures at risk?</summary><div><p>Fettl never changes plant settings itself. If a work order suggests raising a set point, your team checks it against your product and food-safety limits before anyone touches the controls.</p></div></details>
+<details><summary>Does Fettl replace our contractor or BMS?</summary><div><p>No. Your BMS stays as it is and keeps handling alarms. Your contractor makes the fixes, often in PPM visits you already pay for.</p></div></details>
+<details><summary>Will fitting sensors stop production?</summary><div><p>No. Fettl fits the sensors while the plant runs, on any make of chiller or compressor, with their own connection off your IT network.</p><p><span class="ph">[How long fitting takes per machine]</span> <span class="ph">[RAMS and site induction for Fettl fitters]</span></p></div></details>
+<details><summary>How do you show the saving?</summary><div><p>We measure how much each machine used before any change (the baseline) on our own meters, then compare after each fix, so you can put the kWh and £ saved in your energy report. <span class="ph">[How the baseline is adjusted for output and weather]</span></p></div></details>
+<details><summary>What does it cost?</summary><div><p>Nothing up front, so no capital request. We fit the sensors at no cost, and invoice half the verified saving, after it shows up on our meters. No saving, no invoice. <span class="ph">[Contract term and exit terms]</span> <a class="link" href="pricing.html">How the 50/50 works →</a></p></div></details>
 </div>
 </div>
 </section>

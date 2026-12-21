@@ -41,6 +41,10 @@
 .ht-key{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .ht-key span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
 .ht-links a.card>.tag{align-self:flex-start}
+.ht-fix{margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.12);font-size:15px;color:var(--on-dark2)}
+.ht-fix b{display:block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:500;letter-spacing:.06em;color:var(--mint)}
+.ht-wo{display:grid;grid-template-columns:auto 1fr;gap:4px 12px}
+.ht-wo b{padding-top:3px;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;opacity:.65}
 .ht-hint{display:none;margin-top:8px;font-size:11px}
 @media (max-width:640px){.ht-week{padding:16px}.ht-scroll{overflow-x:auto}.ht-scroll svg{min-width:620px}.ht-hint{display:block}}
 </style>
@@ -50,7 +54,8 @@
 <div class="hero-split">
 <div>
 <h1 class="disp h1">Electric heating that runs <span class="hl">when you need it</span></h1>
-<p class="lead">Hot liquor tanks, immersion heaters and wash-down hot water often heat long before anyone needs them. We measure every element. The agent finds the waste and prompts your team. We take half the verified saving, after.</p>
+<p class="lead">Hot liquor tanks, immersion heaters and wash-down hot water often heat long before the next brew or clean. We fit sensors to every element, at no cost and without stopping production.</p>
+<p class="mt16">When Fettl's monitoring software (the agent) finds heat made too early, it sends your team a work order: usually a timer or a set point. Nothing up front; we invoice half the verified saving, after.</p>
 <div class="btns"><a class="btn btn-dark" href="contact.html">Check if your site qualifies</a><a class="btn btn-light" href="#week">See a week of heating</a></div>
 </div>
 <div data-reveal>
@@ -59,8 +64,8 @@
 <p>Less energy on the electric heating elements we changed. <span class="ph">[N] heating systems across [N] sites, [PERIOD]</span></p>
 </div>
 <div class="prompt mt16">
-<div class="mono">WHATSAPP · 16:05 · ILLUSTRATIVE</div>
-<p>The HLT elements reheated on Sunday, but the next brew is Tuesday. Set the heating to start Monday night.</p>
+<div class="mono">WORK ORDER · WHATSAPP · 16:05 · ILLUSTRATIVE</div>
+<p class="ht-wo"><b>Machine</b><span>HLT 1 elements</span><b>Fault</b><span>Reheated on Sunday; next brew is Wednesday</span><b>Action</b><span>Set the heating timer to start the evening before the brew</span><b>Who</b><span>Head brewer</span><b>When</b><span>Today, before the weekend</span></p>
 </div>
 </div>
 </div>
@@ -70,17 +75,17 @@
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px">
 <div>
 <p class="eyebrow">One hot liquor tank, one week</p>
-<h2 class="disp h2">Heat it the night before, <span class="hl">not all week</span></h2>
+<h2 class="disp h2">Heat the tank the night <span class="hl">before each brew</span></h2>
 </div>
 <p class="mono small muted" style="border:1px solid #C9C5BB;background:#fff;padding:8px 12px;border-radius:6px">DWG F-03 · HLT HEATING · ILLUSTRATIVE</p>
 </div>
-<p class="lead">An HLT kept hot between brews pays to replace the heat it loses, hour after hour. Switch between before and after to see the change the agent asks for.</p>
+<p class="lead">An HLT kept hot between brews keeps using electricity to replace the heat it loses. Switch between before and after to see the change the agent asks for.</p>
 <div class="ht-week mt48" id="ht-week" data-reveal>
 <div class="seg" data-seg id="ht-seg" aria-label="Show heating before or after the change">
 <button type="button" value="before" aria-pressed="true">Before</button><button type="button" value="after" aria-pressed="false">After</button>
 </div>
 <div class="ht-scroll mt24"><svg viewBox="0 0 800 250" role="img" aria-labelledby="ht-desc">
-<desc id="ht-desc">Illustrative week for one hot liquor tank. Brews on Tuesday and Thursday mornings. Before: the elements stay on from Monday to Thursday afternoon and again all weekend, through peak-rate hours. After: the elements run only on Monday night and Wednesday night, before each brew.</desc>
+<desc id="ht-desc">Illustrative week for one hot liquor tank. Brews on Wednesday and Friday mornings. Before: the elements stay on from Monday to Friday afternoon and again all weekend, through peak-rate hours. After: the elements run only overnight before each brew, outside peak-rate hours.</desc>
 <g stroke="#E4E1DA" stroke-width="1">
 <path d="M100 40 V230 M200 40 V230 M300 40 V230 M400 40 V230 M500 40 V230 M600 40 V230 M700 40 V230 M800 40 V230"/>
 </g>
@@ -93,19 +98,19 @@
 <text x="0" y="214">PEAK</text>
 </g>
 <g fill="#121512">
-<rect x="225" y="58" width="33" height="30" rx="4"/>
-<rect x="425" y="58" width="33" height="30" rx="4"/>
+<rect x="325" y="58" width="33" height="30" rx="4"/>
+<rect x="525" y="58" width="33" height="30" rx="4"/>
 </g>
 <g fill="#FDE7D3">
 <rect x="166.7" y="196" width="12.5" height="26" rx="2"/><rect x="266.7" y="196" width="12.5" height="26" rx="2"/><rect x="366.7" y="196" width="12.5" height="26" rx="2"/><rect x="466.7" y="196" width="12.5" height="26" rx="2"/><rect x="566.7" y="196" width="12.5" height="26" rx="2"/>
 </g>
 <g class="ht-before" fill="#FB923C">
-<rect x="100" y="124" width="358.3" height="34" rx="6"/>
+<rect x="100" y="124" width="458.3" height="34" rx="6"/>
 <rect x="625" y="124" width="175" height="34" rx="6"/>
 </g>
 <g class="ht-after" fill="#1F8A4C">
-<rect x="183.3" y="124" width="41.7" height="34" rx="6"/>
-<rect x="383.3" y="124" width="41.7" height="34" rx="6"/>
+<rect x="283.3" y="124" width="41.7" height="34" rx="6"/>
+<rect x="483.3" y="124" width="41.7" height="34" rx="6"/>
 </g>
 </svg></div>
 <p class="ht-hint mono small muted">Scroll the chart sideways →</p>
@@ -116,7 +121,7 @@
 <span style="--c:#FDE7D3">Peak-rate hours</span>
 </div>
 <div class="ht-cap">
-<p id="ht-cap" aria-live="polite">Before: the tank is held hot from Monday to Thursday, reheated over the weekend for a brew that isn't until Tuesday, and heated through peak-rate hours.</p>
+<p id="ht-cap" aria-live="polite">Before: the tank is held hot from Monday to Friday, reheated over the weekend for a brew that isn't until Wednesday, and heated through peak-rate hours.</p>
 </div>
 </div>
 </section>
@@ -124,13 +129,13 @@
 <section class="sec grain dk tech">
 <p class="eyebrow">What the agent looks for</p>
 <h2 class="disp h2">Five ways electric heating <span class="orange-t">wastes energy</span></h2>
-<p class="lead">An element that's on draws its full power. So the waste is mostly about when it runs, how hot it runs, and how well it passes heat to the water.</p>
+<p class="lead">An element that's on draws its full power. So the waste comes from when it runs, how hot it runs, and how well it passes heat to the water.</p>
 <div class="grid mt48" data-reveal style="grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))">
-<div class="card"><p class="mono small mint-t">01</p><h3>Reheating before it's needed</h3><p>HLTs and hot-water tanks heated days before the next brew or clean, then kept hot until then.</p></div>
-<div class="card"><p class="mono small mint-t">02</p><h3>Left on when nobody's using it</h3><p>Immersion heaters and wash-down hot water left on overnight, at weekends and through shutdowns.</p></div>
-<div class="card"><p class="mono small mint-t">03</p><h3>Set hotter than the job needs</h3><p>Thermostats set high once and never looked at again, with no link to what the process needs.</p></div>
-<div class="card"><p class="mono small mint-t">04</p><h3>Heating at peak-rate times</h3><p>Heating that runs in the most expensive part of your tariff, when it could run overnight.</p></div>
-<div class="card"><p class="mono small mint-t">05</p><h3>Scale on the elements</h3><p>Scale builds up on elements, so they take longer to heat the same water.</p></div>
+<div class="card"><p class="mono small mint-t">01</p><h3>Reheating before it's needed</h3><p>HLTs and hot-water tanks heated days before the next brew or clean, then kept hot until then.</p><p class="ht-fix"><b>USUAL FIX</b>Set the timer to the production plan. Your brewer or shift lead can do it.</p></div>
+<div class="card"><p class="mono small mint-t">02</p><h3>Left on with the site shut</h3><p>Immersion heaters and wash-down hot water left on overnight, at weekends and through shutdowns.</p><p class="ht-fix"><b>USUAL FIX</b>Add them to the shutdown checklist, within your Legionella controls.</p></div>
+<div class="card"><p class="mono small mint-t">03</p><h3>Set hotter than the job needs</h3><p>Thermostats set high once and never looked at again, with no link to what the process needs.</p><p class="ht-fix"><b>USUAL FIX</b>Check the temperature the process needs, then reset the thermostat.</p></div>
+<div class="card"><p class="mono small mint-t">04</p><h3>Heating at peak-rate times</h3><p>Heating that runs in the most expensive part of your tariff, when it could run overnight.</p><p class="ht-fix"><b>USUAL FIX</b>Move the timer outside peak-rate hours.</p></div>
+<div class="card"><p class="mono small mint-t">05</p><h3>Scale on the elements</h3><p>Scale builds up on elements, so they take longer to heat the same water.</p><p class="ht-fix"><b>USUAL FIX</b>Descale or replace the elements at the next planned stop.</p></div>
 </div>
 </section>
 
@@ -139,14 +144,14 @@
 <div>
 <p class="eyebrow">The prompts</p>
 <h2 class="disp h2">Many fixes are <span class="green-t">a timer or a set point</span></h2>
-<p class="lead">Heating waste is often quick to fix once someone can see it. The agent sends one specific action to the person who can make it, then checks the data to see it's done.</p>
+<p class="lead">Heating waste is often quick to fix once someone can see it. The agent sends one work order to the person who can make the change, then checks the meter to see it's done.</p>
 <a class="btn btn-light mt32" href="how-it-works.html">How the prompts work</a>
 </div>
 <div data-reveal>
 <p class="mono small muted">EXAMPLE PROMPTS · ILLUSTRATIVE</p>
-<div class="prompt light mt16"><div class="mono">WHATSAPP → BREWHOUSE</div><p>The HLT is heating through peak-rate hours on Friday, with no brew until Tuesday. Move the heating to overnight before brew day.</p></div>
-<div class="prompt light mt16"><div class="mono">DASHBOARD → SITE MANAGER</div><p>The wash-down hot water stayed on all weekend with the site shut. Add it to the Friday shutdown list.</p></div>
-<div class="prompt light mt16"><div class="mono">EMAIL → MAINTENANCE</div><p>HLT 2's elements now run longer to heat the same tank than they did at the start of the baseline. Check the elements for scale at the next planned stop.</p></div>
+<div class="prompt light mt16"><div class="mono">WHATSAPP → BREWHOUSE</div><p class="ht-wo"><b>Machine</b><span>HLT 2</span><b>Fault</b><span>Heating through peak-rate hours on Thursday, no brew until Monday</span><b>Action</b><span>Move the heating to Sunday night</span><b>Who</b><span>Brewhouse shift lead</span><b>When</b><span>This week</span></p></div>
+<div class="prompt light mt16"><div class="mono">DASHBOARD → SITE MANAGER</div><p class="ht-wo"><b>Machine</b><span>Wash-down hot water</span><b>Fault</b><span>On all weekend with the site shut</span><b>Action</b><span>Add it to the Friday shutdown list</span><b>Who</b><span>Site manager</span><b>When</b><span>From this Friday</span></p></div>
+<div class="prompt light mt16"><div class="mono">EMAIL → MAINTENANCE</div><p class="ht-wo"><b>Machine</b><span>HLT 2 elements</span><b>Fault</b><span>Take longer to heat the same tank than at the start of the baseline</span><b>Action</b><span>Check the elements for scale</span><b>Who</b><span>Maintenance engineer</span><b>When</b><span>Next planned stop</span></p></div>
 <div class="prompt mt16"><div class="mono">AGENT · 1 WEEK LATER</div><p>HLT now heats the night before each brew. The elements use <span class="ph">[N] kWh</span> less a week.</p></div>
 </div>
 </div>
@@ -161,10 +166,11 @@
 </div>
 <div class="faq" data-reveal>
 <details><summary>Which heating do you monitor?</summary><div><p>Electric heating on big loads: hot liquor tanks, immersion heaters and the hot water used for wash-down. Any make.</p></div></details>
-<details><summary>Will our hot water still be ready when we need it?</summary><div><p>Yes. Prompts are about heating to match your production schedule, not about going without. Your team decides what to change and when.</p></div></details>
-<details><summary>Do we need new controls?</summary><div><p>Often not. Many fixes are a timer or set point on the controls you already have. If a fix needs more than that, the prompt says so.</p></div></details>
-<details><summary>Will fitting sensors stop production?</summary><div><p>No. Sensors go on while the plant runs, with their own connection off your IT network.</p></div></details>
-<details><summary>What does it cost?</summary><div><p>Nothing up front. We invoice half the verified saving, after it shows up on our meters. No saving, no invoice. <a class="link" href="pricing.html">How you pay →</a></p></div></details>
+<details><summary>Will our hot water still be ready when we need it?</summary><div><p>Yes. Work orders move heating to match your production schedule, so the tank is at temperature when the brew or clean starts. Your team decides what to change and when.</p></div></details>
+<details><summary>What about Legionella control?</summary><div><p>Any change to how hot water is stored or when it is heated has to fit your Legionella risk assessment. Your team or water-hygiene contractor checks each work order against it before changing anything. Fettl never changes settings itself. <span class="ph">[How Fettl's prompts take account of Legionella controls]</span></p></div></details>
+<details><summary>Do we need new controls?</summary><div><p>Often not. Many fixes are a timer or set point on the controls you already have. Your BMS stays as it is. If a fix needs more than that, the work order says so.</p></div></details>
+<details><summary>Will fitting sensors stop production?</summary><div><p>No. Fettl fits the sensors while the plant runs, with their own connection off your IT network.</p><p><span class="ph">[How long fitting takes per heater]</span> <span class="ph">[RAMS and site induction for Fettl fitters]</span></p></div></details>
+<details><summary>What does it cost?</summary><div><p>Nothing up front, so no capital request. We invoice half the verified saving, after it shows up on our meters. No saving, no invoice. <span class="ph">[Contract term and exit terms]</span> <a class="link" href="pricing.html">How the 50/50 works →</a></p></div></details>
 </div>
 </div>
 </section>
@@ -183,8 +189,8 @@
   var seg = document.getElementById('ht-seg'), wk = document.getElementById('ht-week'), cap = document.getElementById('ht-cap');
   if (!seg || !wk) return;
   var text = {
-    before: 'Before: the tank is held hot from Monday to Thursday, reheated over the weekend for a brew that isn\'t until Tuesday, and heated through peak-rate hours.',
-    after: 'After: the elements run the night before each brew, outside peak-rate hours, and stay off the rest of the week.'
+    before: 'Before: the tank is held hot from Monday to Friday, reheated over the weekend for a brew that isn\'t until Wednesday, and heated through peak-rate hours.',
+    after: 'After: the elements run overnight before each brew, outside peak-rate hours, and stay off the rest of the week.'
   };
   seg.addEventListener('segchange', function (e) {
     wk.classList.toggle('after', e.detail === 'after');

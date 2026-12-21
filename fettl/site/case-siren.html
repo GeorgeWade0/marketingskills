@@ -48,13 +48,13 @@
 <div>
 <p class="eyebrow mt24">Case study · Brewery · Reading</p>
 <h1 class="disp h1">How Siren cut its whole-site electricity by <span class="hl">11%</span></h1>
-<p class="lead"><span class="ph">[One line: the biggest waste the agent found at Siren, the change that fixed it, and that the brewery paid nothing up front]</span></p>
+<p class="lead"><span class="ph">[One line from the plant room: the biggest waste found at Siren, who on site or which contractor fixed it, and that the brewery paid nothing up front]</span></p>
 <div class="btns"><a class="btn btn-dark" href="contact.html">Check if your site qualifies</a><a class="btn btn-light" href="results.html">All results</a></div>
 </div>
 <div class="card green cs-hero-num">
 <span class="num">11%</span>
 <p class="big">less electricity across the whole site</p>
-<p>Measured on Fettl meters, against a baseline taken before any change.</p>
+<p>Measured on Fettl meters against the baseline: how much the site used before any change.</p>
 </div>
 </div>
 </section>
@@ -67,7 +67,10 @@
 <dl class="facts mt24" style="grid-template-columns:1fr">
 <div><dt>Site</dt><dd>Reading brewery <span class="ph">[Site name and what is on it: brewhouse, packaging, taproom]</span></dd></div>
 <div><dt>Plant monitored</dt><dd><span class="ph">[List each machine monitored: chillers, compressors, heating, cold rooms]</span></dd></div>
+<div><dt>Fitting</dt><dd>Fitted by Fettl without stopping production. <span class="ph">[How long fitting took]</span></dd></div>
 <div><dt>Monitoring since</dt><dd><span class="ph">[Month year]</span></dd></div>
+<div><dt>Prompts handled by</dt><dd><span class="ph">[Who on site handled the prompts: job title]</span></dd></div>
+<div><dt>Team time</dt><dd><span class="ph">[Hours a month spent on prompts]</span></dd></div>
 <div><dt>Saving a year</dt><dd><span class="ph">[kWh]</span> · £<span class="ph">[amount]</span></dd></div>
 <div><dt>Paid up front</dt><dd>Nothing</dd></div>
 </dl>
@@ -81,8 +84,8 @@
 <p class="eyebrow">The site</p>
 <h2 class="disp h2">Where a brewery's <span class="green-t">power goes</span></h2>
 <div class="prose mt24">
-<p>In a brewery, three kinds of plant use most of the electricity. Refrigeration: the glycol chiller that cools fermenters, conditioning tanks and cold rooms. Compressed air, for packaging and the brewhouse. And electric heating in the hot liquor tank.</p>
-<p><span class="ph">[What Siren brews, how many hectolitres a year, how many shifts it runs, and why the team wanted to cut energy]</span></p>
+<p>In a brewery, three kinds of plant use most of the electricity. Refrigeration: the glycol chiller that cools fermenters, conditioning tanks and cold rooms. Compressed air, for packaging and the brewhouse. Electric heating in the hot liquor tank (HLT).</p>
+<p><span class="ph">[What Siren brews, how many hectolitres a year, how many shifts it runs, and why the team wanted to cut energy]</span> <span class="ph">[Who looks after the plant at Siren: an in-house engineer, the head brewer, or contractors on PPM contracts]</span></p>
 </div>
 <a class="link mt24" style="display:inline-block" href="refrigeration.html">How we monitor refrigeration →</a>
 </div>
@@ -100,31 +103,32 @@
 
 <section class="sec grain dk tech">
 <p class="eyebrow">What we found</p>
-<h2 class="disp h2">Sensors on. <span class="mint-t">Production running.</span></h2>
-<p class="lead">Sensors went on each big machine without stopping production. Within <span class="ph">[N weeks]</span> the data showed where the waste was.</p>
+<h2 class="disp h2">Fitted without <span class="mint-t">stopping production</span></h2>
+<p class="lead">Fettl fitted sensors to each big machine while Siren kept brewing and packaging. Within <span class="ph">[N weeks]</span> the agent, Fettl's monitoring software, showed where the waste was and sent prompts like these.</p>
 <div class="grid mt48 cs-find" data-reveal>
 <div class="card"><span class="tag dark">Refrigeration</span><h3 class="mt16"><span class="ph">[What the refrigeration data showed: set points, night and weekend running, defrosts, short-cycling]</span></h3>
-<div class="prompt light mt24"><div class="mono">EMAIL → REFRIGERATION CONTRACTOR · ILLUSTRATIVE</div><p>The glycol set point is colder than the tanks need. Please raise it at the next service visit.</p></div></div>
+<div class="prompt light mt24"><div class="mono">EMAIL → SITE ENGINEER · ILLUSTRATIVE</div><p>Chillers 1 and 2 are short-cycling overnight and taking turns to carry a light load. Ask the refrigeration contractor to check the staging at the next PPM.</p></div></div>
 <div class="card"><span class="tag dark">Compressed air</span><h3 class="mt16"><span class="ph">[What the compressed air data showed: unloaded running, leaks, pressure set higher than needed]</span></h3>
-<div class="prompt light mt24"><div class="mono">WHATSAPP → PACKAGING · ILLUSTRATIVE</div><p>The compressor ran unloaded after packaging finished. Set it to shut down outside packaging hours.</p></div></div>
+<div class="prompt light mt24"><div class="mono">WHATSAPP → SHIFT LEAD · ILLUSTRATIVE</div><p>Compressor ran from 06:00 Saturday to 22:00 Sunday with no packaging booked. A leak on the keg line is likely: tag it for the next maintenance day.</p></div></div>
 <div class="card"><span class="tag dark">Electric heating</span><h3 class="mt16"><span class="ph">[What the heating data showed: when the HLT or hot water heated against when it was used]</span></h3>
-<div class="prompt light mt24"><div class="mono">DASHBOARD → BREWHOUSE · ILLUSTRATIVE</div><p>The HLT reheated on Sunday, but the next brew is Tuesday. Start the heating on Monday night.</p></div></div>
+<div class="prompt light mt24"><div class="mono">DASHBOARD → BREWHOUSE · ILLUSTRATIVE</div><p>HLT reheated at 05:00 on Wednesday, but mash-in is Friday. Move the heating start to Thursday night.</p></div></div>
 </div>
-<p class="small mt24" style="color:var(--on-dark2)">Prompts are illustrative examples of the format, not messages sent at Siren.</p>
+<p class="small mt24" style="color:var(--on-dark2)">Prompts are illustrative examples of the format, not messages sent at Siren. Each one names the machine, the fault, the fix, who does it and when. <span class="ph">[The real prompts Siren received, if the brewery agrees to share them]</span></p>
 </section>
 
 <section class="sec">
 <div class="cols wide-left">
 <div>
 <p class="eyebrow">What changed</p>
-<h2 class="disp h2">Their team made <span class="hl">the changes</span></h2>
-<p class="lead">Fixes are made by the brewery's own staff or its existing contractors, often in visits it already pays for. The agent tells them what to change.</p>
+<h2 class="disp h2">Their team and contractor <span class="hl">made the changes</span></h2>
+<p class="lead">Fettl never changes plant settings itself. The brewery's own staff and its existing contractors made each fix, often at visits it already pays for.</p>
 </div>
 <ol class="tl" data-reveal>
-<li class="on"><p class="when">Brewery's own team</p><h3>Changes made on site</h3><p><span class="ph">[What Siren's staff changed themselves: timers, set points, valves]</span></p></li>
-<li class="on"><p class="when">Refrigeration contractor</p><h3>Changes made at service visits</h3><p><span class="ph">[What the contractor changed, and whether it was in a visit already paid for]</span></p></li>
-<li><p class="when">Fettl's engineers</p><h3>Checked and confirmed</h3><p><span class="ph">[What Fettl's engineers checked or advised on]</span></p></li>
-<li><p class="when">Time and cost</p><h3>How long it took</h3><p><span class="ph">[How long the changes took, and whether anything was bought]</span></p></li>
+<li class="on"><p class="when">Fettl</p><h3>Sensors fitted</h3><p>Fettl fitted the sensors on their own connection, off the brewery's IT network. Fitting the sensors did not change the BMS or any plant settings. <span class="ph">[Any RAMS, permits or isolations needed for fitting]</span></p></li>
+<li class="on"><p class="when">Brewery's own team</p><h3>Prompts handled on site</h3><p><span class="ph">[Who on site handled the prompts, what they changed themselves (timers, set points, valves), and hours a month spent on prompts]</span></p></li>
+<li class="on"><p class="when">Refrigeration contractor</p><h3>Fixes at service visits</h3><p><span class="ph">[Which fixes were done at an existing service visit, which needed a call-out, and any extra charge]</span></p></li>
+<li><p class="when">Fettl's engineers</p><h3>Checked before sending</h3><p><span class="ph">[What Fettl's engineers checked before each prompt went out, and what they advised the contractor on]</span></p></li>
+<li><p class="when">Time and cost</p><h3>What it took</h3><p><span class="ph">[How long each fix took, and whether any parts or kit were bought]</span></p></li>
 </ol>
 </div>
 </section>
@@ -132,7 +136,7 @@
 <section class="sec grain pine">
 <div class="narrow mx" data-reveal>
 <p class="eyebrow">In their words</p>
-<p class="quote mt24">"<span class="ph">[Quote from the head brewer, operations lead or MD at Siren: what they found and what the saving meant]</span>"</p>
+<p class="quote mt24">"<span class="ph">[Quote from the person at Siren who handled the prompts (site engineer, head brewer or operations lead): what the prompts asked, how much of their time it took, and what they showed the MD]</span>"</p>
 <p class="who" style="color:var(--on-dark2)"><span class="ph">[Name]</span>, <span class="ph">[Job title]</span>, Siren Craft Brew</p>
 </div>
 </section>
@@ -140,7 +144,7 @@
 <section class="sec">
 <p class="eyebrow">The result</p>
 <h2 class="disp h2">Whole-site electricity <span class="green-t">down 11%</span></h2>
-<p class="lead">Measured against the baseline taken before any change.</p>
+<p class="lead">Each machine and the whole site, before and after, on the same Fettl meters.</p>
 <div class="tbl-wrap cs-tbl mt48" data-reveal>
 <table class="tbl">
 <thead><tr><th>Plant</th><th class="r">Before (kWh/yr)</th><th class="r">After (kWh/yr)</th><th class="r us">Change</th></tr></thead>
@@ -159,17 +163,18 @@
 <div data-reveal>
 <p class="eyebrow">How we measured it</p>
 <h2 class="disp h3 mt16">Our meters, before and after</h2>
-<p class="mt16 muted">Fettl's own meters on each machine and on the site supply.</p>
+<p class="mt16 muted">Fettl's own meters on each machine and on the site supply. The baseline is how much each one used before any change.</p>
 <dl class="facts mt24" style="grid-template-columns:1fr 1fr">
 <div><dt>Baseline period</dt><dd><span class="ph">[Start date to end date]</span></dd></div>
 <div><dt>Comparison period</dt><dd><span class="ph">[Start date to end date]</span></dd></div>
 <div style="grid-column:1/-1"><dt>Output and weather</dt><dd><span class="ph">[How brewing volume and outside temperature were accounted for]</span></dd></div>
+<div style="grid-column:1/-1"><dt>Report for the MD</dt><dd><span class="ph">[What Siren showed its MD or finance director: the energy report, kWh and £ by machine, and how often]</span></dd></div>
 </dl>
 </div>
 <div data-reveal>
 <p class="eyebrow">What it cost the brewery</p>
 <h2 class="disp h3 mt16">Nothing up front</h2>
-<p class="mt16 muted">Under the 50/50 model, Fettl invoices half the verified saving, after it is made.</p>
+<p class="mt16 muted">Nothing to buy, so no capital request. Under the 50/50 model, Fettl invoices half the verified saving, after it is made.</p>
 <div class="grid gap0 cs-cost mt24">
 <div class="card"><p class="mono small muted">Verified saving</p><p class="disp h3 mt8">£<span class="ph">[ ]</span></p></div>
 <div class="card"><p class="mono small muted">Fettl invoiced</p><p class="disp h3 mt8">£<span class="ph">[ ]</span></p></div>
@@ -182,7 +187,7 @@
 
 <section class="sec">
 <p class="eyebrow">More brewery results</p>
-<h2 class="disp h2">Read the <span class="green-t">other two</span></h2>
+<h2 class="disp h2">Two more <span class="green-t">brewery sites</span></h2>
 <div class="grid g2 cs-more mt48" data-reveal>
 <a class="card" href="case-left-handed-giant.html"><span class="tag">Brewery · Bristol</span><span class="num mt24" style="display:block">27%</span><h3>How Left Handed Giant cut its whole-site electricity by 27%</h3><span class="more">Read the case study →</span></a>
 <a class="card" href="case-northern-monk.html"><span class="tag">Brewery · Leeds</span><span class="num mt24" style="display:block">12%</span><h3>How Northern Monk cut its whole-site electricity by 12%</h3><span class="more">Read the case study →</span></a>

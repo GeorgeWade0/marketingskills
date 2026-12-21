@@ -52,14 +52,17 @@
 .ca-row>.ca-dwg{flex:3 1 520px}
 .ca-row>:last-child{flex:2 1 320px}
 .ca-steps{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.ca-wo{display:grid;grid-template-columns:auto 1fr;gap:4px 12px}
+.ca-wo b{padding-top:3px;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;opacity:.65}
 </style>
 
 <section class="hero grain dots">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="sectors.html">Sectors</a><span aria-hidden="true">/</span><span>Compressed air</span></nav>
 <div class="hero-split">
 <div>
-<h1 class="disp h1">Compressed air monitoring that finds <span class="hl">air made for nothing</span></h1>
-<p class="lead">Compressors run whether anyone needs the air or not. We measure every compressor on your site. The agent finds the waste and prompts your team and contractor. We take half the verified saving, after.</p>
+<h1 class="disp h1">Stop paying for <span class="hl">compressed air you don’t use</span></h1>
+<p class="lead">Compressors often keep running after the last shift, making air that goes straight out through leaks. We fit a sensor to every compressor on your site, at no cost and without stopping production.</p>
+<p class="mt16">When Fettl's monitoring software (the agent) finds air made for nothing, it sends a work order to your shift or compressor contractor. Nothing up front; we invoice half the verified saving, after.</p>
 <div class="btns"><a class="btn btn-dark" href="contact.html">Check if your site qualifies</a><a class="btn btn-light" href="#waste">Where the air goes</a></div>
 </div>
 <div data-reveal>
@@ -68,8 +71,8 @@
 <p>Less energy on the compressed air we changed. <span class="ph">[N] compressed air systems across [N] sites, [PERIOD]</span></p>
 </div>
 <div class="prompt mt16">
-<div class="mono">WHATSAPP · 07:15 · ILLUSTRATIVE</div>
-<p>Compressor B kept loading on Sunday with the site shut. That air went out through leaks. Can the shift walk the line on Monday with leak tags?</p>
+<div class="mono">WORK ORDER · WHATSAPP · 07:15 · ILLUSTRATIVE</div>
+<p class="ca-wo"><b>Machine</b><span>Compressor B</span><b>Fault</b><span>Kept loading all Sunday with the site shut, feeding leaks</span><b>Action</b><span>Walk the main line and tag the leaks</span><b>Who</b><span>Early shift fitter</span><b>When</b><span>Monday, before the lines start</span></p>
 </div>
 </div>
 </div>
@@ -83,7 +86,7 @@
 </div>
 <p class="mono small muted" style="border:1px solid #C9C5BB;background:#fff;padding:8px 12px;border-radius:6px">DWG F-02 · COMPRESSED AIR SYSTEM · NTS</p>
 </div>
-<p class="lead">Pick a number to see what goes wrong at each point, and what the fix usually is.</p>
+<p class="lead">Pick a number to see what goes wrong at each point, what the fix usually is, and who usually does it.</p>
 <div class="cols mt48 ca-row">
 <div class="ca-dwg" data-reveal>
 <svg viewBox="0 0 800 400" role="img" aria-label="Diagram of a compressed air system: two compressors feed a receiver, then a dryer and filter, then a main line with drops to a packing line, an open blow-off and tools. Six numbered points mark where energy is wasted.">
@@ -133,12 +136,12 @@
 <button type="button" value="1" aria-pressed="true">1</button><button type="button" value="2" aria-pressed="false">2</button><button type="button" value="3" aria-pressed="false">3</button><button type="button" value="4" aria-pressed="false">4</button><button type="button" value="5" aria-pressed="false">5</button><button type="button" value="6" aria-pressed="false">6</button>
 </div>
 <div class="ca-panels" aria-live="polite">
-<div class="ca-panel" data-panel="1"><span class="tag rust">01 · Compressors</span><h3>Running unloaded or out of hours</h3><p>A compressor that's running but not making air still draws a large share of its full-load power. Compressors left on overnight, at weekends or after the last shift mostly feed leaks.</p><div class="fix"><p class="mono">THE USUAL FIX</p><p>A timer or shut-down outside production hours, and shorter unloaded running before the machine stops.</p></div></div>
-<div class="ca-panel" data-panel="2"><span class="tag rust">02 · Pipework</span><h3>Air leaks</h3><p>Leaks waste air all day, every day, and you can't hear most of them over a running plant. Every litre that leaks still has to be made.</p><div class="fix"><p class="mono">THE USUAL FIX</p><p>Walk the line when the site is quiet, tag the leaks and fix the worst first, often in planned maintenance.</p></div></div>
-<div class="ca-panel" data-panel="3"><span class="tag rust">03 · Receiver and controls</span><h3>Pressure set higher than the line needs</h3><p>Generation pressure is often set to cover the worst point on site, or left where it was set years ago. Higher pressure takes more power to make, and pushes more air out through every leak.</p><div class="fix"><p class="mono">THE USUAL FIX</p><p>Find the lowest pressure your equipment needs, and set generation to match.</p></div></div>
-<div class="ca-panel" data-panel="4"><span class="tag rust">04 · Sequencing</span><h3>Compressors fighting each other</h3><p>Two compressors both running part loaded, or swapping the lead back and forth, use more than one running fully loaded with the other off.</p><div class="fix"><p class="mono">THE USUAL FIX</p><p>Set the sequencing so one machine leads and the others follow only as demand rises.</p></div></div>
-<div class="ca-panel" data-panel="5"><span class="tag rust">05 · End use</span><h3>Air used for jobs that don't need it</h3><p>Compressed air is an expensive way to use electricity. Open blow-offs, air used to clean down, and air left on to machines that have stopped all add to the load.</p><div class="fix"><p class="mono">THE USUAL FIX</p><p>Isolate air to stopped machines, and use nozzles or other kit where open blow-off isn't needed.</p></div></div>
-<div class="ca-panel" data-panel="6"><span class="tag rust">06 · Treatment</span><h3>Filter and dryer pressure drop</h3><p>Clogged filters and struggling dryers make the compressor push harder to deliver the same pressure at the line.</p><div class="fix"><p class="mono">THE USUAL FIX</p><p>Change filters on condition, not only by the calendar, and check the dryer is working as it should.</p></div></div>
+<div class="ca-panel" data-panel="1"><span class="tag rust">01 · Compressors</span><h3>Running unloaded or out of hours</h3><p>A compressor that's running but not making air still draws a large share of its full-load power. Compressors left on overnight, at weekends or after the last shift mostly feed leaks.</p><div class="fix"><p class="mono">THE USUAL FIX</p><p>A timer or shut-down outside production hours, and shorter unloaded running before the machine stops. Usually set by your compressor contractor.</p></div></div>
+<div class="ca-panel" data-panel="2"><span class="tag rust">02 · Pipework</span><h3>Air leaks</h3><p>Leaks waste air all day, every day, and you can't hear most of them over a running plant. Every litre that leaks still has to be made.</p><div class="fix"><p class="mono">THE USUAL FIX</p><p>Walk the line during a shutdown, with the system still under pressure, so you can hear the leaks. Tag them and fix the worst first, often in planned maintenance.</p></div></div>
+<div class="ca-panel" data-panel="3"><span class="tag rust">03 · Receiver and controls</span><h3>Pressure set higher than the line needs</h3><p>Generation pressure is often set to cover the worst point on site, or left where it was set years ago. Higher pressure takes more power to make, and pushes more air out through every leak.</p><div class="fix"><p class="mono">THE USUAL FIX</p><p>Find the lowest pressure your equipment needs, and set generation to match. Your contractor makes the change once production has agreed the figure.</p></div></div>
+<div class="ca-panel" data-panel="4"><span class="tag rust">04 · Sequencing</span><h3>Compressors fighting each other</h3><p>Two compressors both running part loaded, or swapping the lead back and forth, use more than one running fully loaded with the other off.</p><div class="fix"><p class="mono">THE USUAL FIX</p><p>Set the sequencing so one machine leads and the others follow only as demand rises. Usually done at the next service visit.</p></div></div>
+<div class="ca-panel" data-panel="5"><span class="tag rust">05 · End use</span><h3>Air used for jobs that don't need it</h3><p>Compressed air is an expensive way to use electricity. Open blow-offs, air used to clean down, and air left on to machines that have stopped all add to the load.</p><div class="fix"><p class="mono">THE USUAL FIX</p><p>Isolate air to stopped machines, and fit nozzles or other kit where open blow-off isn't needed. Usually a job for your maintenance team.</p></div></div>
+<div class="ca-panel" data-panel="6"><span class="tag rust">06 · Treatment</span><h3>Filter and dryer pressure drop</h3><p>Clogged filters and struggling dryers make the compressor push harder to deliver the same pressure at the line.</p><div class="fix"><p class="mono">THE USUAL FIX</p><p>Change filters when the pressure drop across them says so, as well as by date, and check the dryer at the next service.</p></div></div>
 </div>
 </div>
 </div>
@@ -151,15 +154,15 @@
 <h2 class="disp h2">From the compressor <span class="mint-t">to a prompt</span></h2>
 <div class="steps ca-steps mt48" data-reveal>
 <div class="step"><div class="disp">01</div><h3>We fit it, free</h3><p>Sensors on every compressor, any make, fitted while the plant runs. Their own connection, off your IT network.</p></div>
-<div class="step"><div class="disp">02</div><h3>The agent watches</h3><p>It reads each compressor every 30 seconds and spots air made when nothing on site needs it.</p></div>
-<div class="step"><div class="disp">03</div><h3>Your team acts</h3><p>A prompt goes to the shift or your compressor contractor, timed to visits you already pay for.</p></div>
-<div class="step"><div class="disp">04</div><h3>We prove it</h3><p>Each saving is measured against a baseline on our own meters. We invoice half, after.</p></div>
+<div class="step"><div class="disp">02</div><h3>The agent reads it</h3><p>Fettl's monitoring software reads each compressor every 30 seconds and spots air made when nothing on site needs it.</p></div>
+<div class="step"><div class="disp">03</div><h3>Your team acts</h3><p>A work order goes to the shift or your compressor contractor, timed to service visits you already pay for. Fettl never changes settings itself.</p></div>
+<div class="step"><div class="disp">04</div><h3>We prove it</h3><p>Each saving is measured on our own meters against how much the compressor used before any change. We invoice half, after.</p></div>
 </div>
 </div>
 <div data-reveal>
 <p class="mono small" style="color:var(--on-dark2)">EXAMPLE PROMPTS · ILLUSTRATIVE</p>
-<div class="prompt light mt16"><div class="mono">EMAIL → COMPRESSOR CONTRACTOR</div><p>Compressors A and B swap the lead every few minutes, and both run part loaded. Please set A to lead and B to follow at next week's service.</p></div>
-<div class="prompt light mt16"><div class="mono">DASHBOARD → SITE MANAGER</div><p>Compressor A keeps loading after the packing line stops at 22:00. Check the line's air is isolated at shutdown.</p></div>
+<div class="prompt light mt16"><div class="mono">EMAIL → COMPRESSOR CONTRACTOR</div><p class="ca-wo"><b>Machine</b><span>Compressors A and B</span><b>Fault</b><span>Swap the lead every few minutes, both part loaded</span><b>Action</b><span>Set A to lead and B to follow</span><b>Who</b><span>Compressor contractor</span><b>When</b><span>Service visit, Wednesday 9th</span></p></div>
+<div class="prompt light mt16"><div class="mono">DASHBOARD → SITE MANAGER</div><p class="ca-wo"><b>Machine</b><span>Compressor A</span><b>Fault</b><span>Keeps loading after the packing line stops at 22:00</span><b>Action</b><span>Isolate the packing line's air at shutdown</span><b>Who</b><span>Night shift lead</span><b>When</b><span>From tonight</span></p></div>
 <div class="prompt light mt16"><div class="mono">AGENT · 3 DAYS LATER</div><p>Sequencing changed. Compressor B now runs <span class="ph">[N] hours</span> less a week.</p></div>
 </div>
 </div>
@@ -174,10 +177,10 @@
 </div>
 <div class="faq" data-reveal>
 <details><summary>Do we have to find the leaks ourselves?</summary><div><p>Your team or contractor finds and fixes them. The agent tells you when compressors are making air that nothing on site should be using, so you know when to look and can see the saving once the leaks are fixed.</p></div></details>
-<details><summary>Does it work with our make of compressor?</summary><div><p>Yes. We fit sensors to any make, fixed or variable speed.</p></div></details>
-<details><summary>Does Fettl replace our compressor contractor?</summary><div><p>No. We work alongside them. The agent tells them what to change, and the fixes often fit into service visits you already pay for.</p></div></details>
-<details><summary>Will fitting sensors stop production?</summary><div><p>No. Sensors go on while the plant runs, with their own connection off your IT network.</p></div></details>
-<details><summary>What does it cost?</summary><div><p>Nothing up front. We invoice half the verified saving, after it shows up on our meters. No saving, no invoice. <a class="link" href="pricing.html">How you pay →</a></p></div></details>
+<details><summary>Does it work with our make of compressor?</summary><div><p>Yes. We fit sensors to any make, fixed or variable speed. Your compressor controls and BMS stay as they are.</p></div></details>
+<details><summary>Does Fettl replace our compressor contractor?</summary><div><p>No. We work alongside them. The agent sends them a work order saying what to change, and the fixes often fit into service visits you already pay for.</p></div></details>
+<details><summary>Will fitting sensors stop production?</summary><div><p>No. Fettl fits the sensors while the plant runs, with their own connection off your IT network.</p><p><span class="ph">[How long fitting takes per compressor]</span> <span class="ph">[RAMS and site induction for Fettl fitters]</span></p></div></details>
+<details><summary>What does it cost?</summary><div><p>Nothing up front, so no capital request. We invoice half the verified saving, after it shows up on our meters. No saving, no invoice. <span class="ph">[Contract term and exit terms]</span> <a class="link" href="pricing.html">How the 50/50 works →</a></p></div></details>
 </div>
 </div>
 </section>

@@ -171,6 +171,21 @@ Before you use these lines, ask Chris to confirm that each one matches what Fett
 - **"We have an energy broker."** "Your broker sets the price per unit. We cut the units. The two work together."
 - **"What's the catch?"** "We only get paid from a saving we can measure on our meters. [Contract term and exit terms.]"
 
+## 6a. Using Apollo with Chris's company list
+
+Use an Apollo account in Fettl's name, on a Fettl email address. Do not use a Zevero Apollo seat.
+
+1. **Prepare the list.** Make a CSV with one row for each company and these columns: `company_name, website_domain, segment, tier`. The domain matters most, because Apollo matches on the domain more reliably than on the name.
+2. **Import the companies.** In Apollo, go to Companies (Accounts), import the CSV, and save the companies as a list called "Fettl test 1".
+3. **Find the people.** In People search, filter by Company lists = "Fettl test 1", Location = United Kingdom, and these job titles: Engineering Manager, Head of Engineering, Facilities Manager, Maintenance Manager, Site Manager, Plant Manager, Operations Director, Operations Manager, Technical Director, Finance Director.
+4. **Choose 1 or 2 people at each company.** Take the best engineering or facilities contact first, then one operations or finance contact. Save them to a people list.
+5. **Get and check the emails.** Reveal the work emails, which uses credits. Run the export through a separate verifier, and remove any address that is not "valid". Remove personal addresses (Gmail, Hotmail and similar).
+6. **Check the entity type.** Look up each company on Companies House. Remove sole traders and partnerships.
+7. **Send.** Either connect the Fettl sending mailboxes to Apollo and build the four emails as an Apollo sequence, or export the CSV to Instantly. In both cases, turn off open and click tracking and keep each mailbox to 20 sends a day.
+8. **Log replies** in the tracking sheet, or in Apollo if Fettl uses it as its CRM.
+
+Check the credits on Fettl's Apollo plan before step 5. About 200 contacts need about 200 email reveals, and the free plan may not have enough.
+
 ## 7. Tracking sheet
 
 Use one row for each contact, with these columns:
